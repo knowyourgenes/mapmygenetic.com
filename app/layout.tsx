@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://mapmygenetic.com"),
   title: "MapMyGenetic.com · Genetics, answered plainly",
   description:
     "An open library of honest, cited, jargon-free answers to the questions people actually ask about genetic testing, inheritance, ancestry, and disease risk. Reviewed by clinicians.",
